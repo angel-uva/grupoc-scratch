@@ -1,9 +1,17 @@
 # Grupo C -Scratch
-Repositorio del Grupo C para Scratch.  
+Repositorio del Grupo C para Scratch
 Parte de actualizacion individual de cada practica
+
+## Proyecto scratch David Marciel
+**[Marcar un gol sin que te pillen](https://scratch.mit.edu/projects/1447522399)**
+
+- El proyecto consiste en un programa de scratch en el que un gato intenta meter un gol al arco iris, para ello tiene que conseguir coger la pelota y despues llegar al arco iris.
+- Para que el juego sea mas complicado un murcielago te persigue.
+- Si es el quien llega a la pelota o te atrapa con ella gana el murcielago.
+
+El jugador controla al gato y lo mueve pulsando las flechas del teclado. El murcielago persigue la pelota y el pterodactilo anima el juego.
+
+## Proyecto Noemi
 * **Integrante:** Noemi Collazos Martin
 * **Enlace al proyecto de Scratch:** https://scratch.mit.edu/projects/1449521619
 * **Descripción:** El proyecto realiza un juego basado en Mario Bros donde debe capturar todas las monedas posibles en menos de 60 segundos.   Mario se controla con las flechas izquierda y derecha para moverse por la pantalla. Posibles ampliaciones seria incorporar mas jugadores para hacer una competicion y que caigan monedas de diversas puntuaciones.  
-
-
-
