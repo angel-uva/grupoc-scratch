@@ -25,3 +25,8 @@ El jugador controla al gato y lo mueve pulsando las flechas del teclado. El murc
 * Una posible mejora de futura sería modificar los animales que caen del cielo, de manera que cada vez caiga uno distinto.  
 **Enlace al juego:** https://scratch.mit.edu/projects/1447540344  
 
+## Proyecto "Fruit Catcher"
+* **Alumno:** Angel Martínez González
+* Captura 20 frutas antes de que se acabe el tiempo (30 segundos). Y cuidado con no capturar ninguna de las trampas.
+* Tienes 3 vidas para lograrlo.
+* **Enlace Scratch:** https://scratch.mit.edu/projects/1447899275
