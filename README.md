@@ -30,7 +30,3 @@ El jugador controla al gato y lo mueve pulsando las flechas del teclado. El murc
 * Captura 20 frutas antes de que se acabe el tiempo (30 segundos). Y cuidado con no capturar ninguna de las trampas.
 * Tienes 3 vidas para lograrlo.
 * **Enlace Scratch:** https://scratch.mit.edu/projects/1447899275
-
-
-
-
