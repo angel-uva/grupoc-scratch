@@ -14,7 +14,7 @@ El jugador controla al gato y lo mueve pulsando las flechas del teclado. El murc
 ## Proyecto Noemi
 * **Integrante:** Noemi Collazos Martin
 * **Enlace al proyecto de Scratch:** https://scratch.mit.edu/projects/1449521619
-* **Descripción:** El proyecto realiza un juego basado en Mario Bros donde debe capturar todas las monedas posibles en menos de 60 segundos.   Mario se controla con las flechas izquierda y derecha para moverse por la pantalla. Posibles ampliaciones seria incorporar mas jugadores para hacer una competicion y que caigan monedas de diversas puntuaciones.
+* **Descripción:** El proyecto realiza un juego basado en Mario Bros donde debe capturar todas las monedas y estrellas (vidas) posibles en menos de 60 segundos. Mario se controla con las flechas izquierda y derecha para moverse por la pantalla. Posibles ampliaciones seria incorporar mas jugadores para hacer una competicion, que caigan monedas de diversas puntuaciones y otro tipo de elementos que puedan restar vidas a cada jugador.
 
 ## Proyecto María
 **Maria Guadarrama**  
